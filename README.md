@@ -47,16 +47,10 @@ Hey! I'm **Yash**, a Computer Science & Engineering student who enjoys learning 
 | [Schedulify](https://github.com/yashsawalakhe/Schedulify) | A timetable website project. |
 | [KINDERGARDEN-LONARA](https://github.com/yashsawalakhe/KINDERGARDEN-LONARA) | A website project for a kindergarten. |
 | [my-github-flow](https://github.com/yashsawalakhe/my-github-flow) | A repository for learning and practising GitHub workflows. |
+| [my-portfolio](https://yashsawalakhe.github.io/portfolio/) |portfolio |
+
 
 ---
-
-## 🌐 What I'm Planning
-
-- **Personal Portfolio:** A website to introduce myself and showcase my projects.
-- **E-commerce Project:** A responsive shopping application to practise front-end development and build practical features.
-
-*These are planned projects, not completed or deployed applications.*
-
 ---
 
 ## 📊 GitHub
